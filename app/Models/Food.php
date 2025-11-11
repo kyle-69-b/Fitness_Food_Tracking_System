@@ -9,12 +9,8 @@ class Food extends Model
 {
     use HasFactory;
 
-    protected $fillable = [
-        'name', 'calories', 'protein', 'carbs', 'fat'
-    ];
-
-    public function meals()
-    {
-        return $this->hasMany(Meal::class);
-    }
+    protected $table = 'foods'; // explicitly set table name
+    protected $fillable = ['name', 'calories', 'protein', 'carbs', 'fat'];
 }
+
+

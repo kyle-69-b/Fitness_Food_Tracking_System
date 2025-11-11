@@ -10,11 +10,11 @@ return new class extends Migration
     {
         Schema::create('foods', function (Blueprint $table) {
             $table->id();
-            $table->string('name');
-            $table->integer('calories');
-            $table->float('protein')->nullable();
-            $table->float('carbs')->nullable();
-            $table->float('fat')->nullable();
+            $table->string('name')->unique();
+            $table->integer('calories')->default(0);
+            $table->integer('protein')->default(0);
+            $table->integer('carbs')->default(0);
+            $table->integer('fat')->default(0);
             $table->timestamps();
         });
     }
@@ -24,4 +24,3 @@ return new class extends Migration
         Schema::dropIfExists('foods');
     }
 };
-

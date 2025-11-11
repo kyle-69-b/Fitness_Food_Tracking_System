@@ -1,14 +1,14 @@
 <?php
 
-namespace App\Livewire;
+namespace App\Http\Livewire;
 
 use Livewire\Component;
 
-class DiarySection extends Component
+class ProgressSection extends Component
 {
     public function render()
     {
-        return view('livewire.diary-section')
+        return view('livewire.progress-section')
             ->layout('layouts.app'); // ✅ Correct path
     }
 }
